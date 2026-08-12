@@ -1,0 +1,69 @@
+{
+  "opcion_b": {
+    "modelos": {
+      "Linear Regression": {
+        "r2": 0.414174634624052,
+        "rmse": 3779.746151473177,
+        "rmse_pct_media": 67.54330888732764
+      },
+      "Random Forest": {
+        "r2": 0.49791528986112965,
+        "rmse": 3499.186140353639,
+        "rmse_pct_media": 62.529757518251394
+      }
+    },
+    "importancia_top8": {
+      "price_segment_Premium": 0.433,
+      "discount_pct": 0.1239,
+      "rating": 0.0867,
+      "price_segment_Mid": 0.0758,
+      "channel_E-commerce B2B": 0.0361,
+      "country_México": 0.0331,
+      "retailer_type_Superstore": 0.0313,
+      "country_Colombia": 0.0304
+    },
+    "r2_prediciendo_quantity": -0.12036953099332859,
+    "r2_prediciendo_unit_price": 0.9801463088503847,
+    "rmse_baseline_media": 4946.9807937854,
+    "revenue_medio_test": 5596.033439490446,
+    "n_train": 469,
+    "n_test": 157,
+    "corr_quantity": {
+      "unit_price": 0.0192,
+      "discount_pct": 0.0648,
+      "rating": -0.0097,
+      "stock": -0.0037
+    }
+  },
+  "opcion_a": {
+    "silhouette": 0.3372640581583419,
+    "n_retailers": 82,
+    "rango_revenue": [
+      425.37,
+      166591.45
+    ],
+    "perfil": {
+      "0": {
+        "retailers": 35,
+        "revenue": 2570346.49,
+        "pct_premium": 14.36,
+        "cancelacion": 6.78,
+        "pct_revenue": 70.61
+      },
+      "1": {
+        "retailers": 36,
+        "revenue": 659739.2,
+        "pct_premium": 0.86,
+        "cancelacion": 5.09,
+        "pct_revenue": 18.12
+      },
+      "2": {
+        "retailers": 11,
+        "revenue": 410321.76,
+        "pct_premium": 27.42,
+        "cancelacion": 30.38,
+        "pct_revenue": 11.27
+      }
+    }
+  }
+}
